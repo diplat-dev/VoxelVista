@@ -1,0 +1,18 @@
+[package]
+name = "voxelvista"
+version = "0.1.0"
+edition = "2024"
+authors = ["diplat"]
+description = "A peaceful creative voxel exploration sandbox built with Rust and Bevy."
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+bevy = "=0.18.1"
+futures-lite = "2.6"
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
